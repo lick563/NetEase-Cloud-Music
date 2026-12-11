@@ -1,1 +1,181 @@
-# NetEase-Cloud-Music <p align="center"> <b>一款基于公开接口实现的第三方网易云音乐开源客户端 / 工具</b> </p> <p align="center"> <a href="https://www.gnu.org/licenses/agpl-3.0"><img src="https://img.shields.io/badge/License-AGPL%20v3-blue.svg" alt="License: AGPL-3.0"></a> <img src="https://img.shields.io/badge/non--commercial-red.svg" alt="Non-Commercial Only"> <br> </p> > ⚠️ **重要声明（务必先读）** > > 1. 本项目为**个人开源学习项目**，与「网易云音乐」及其运营方**不存在任何隶属、授权、合作、代言关系**，并非网易云音乐官方出品、官方客户端或官方合作产品。 > 2. 本项目**仅供个人技术学习、研究与开源交流使用**，**严禁以任何形式用于商业用途**（详见下文「使用约束与禁止事项」）。 > 3. 项目涉及的全部音乐作品、封面、歌词、商标、界面素材等版权，均归网易云音乐平台及对应权利人所有。本项目不存储、不提供、不传播任何受版权保护的音乐资源。 --- ## 📖 项目简介 NetEase-Cloud-Music 是一个轻量、开源的第三方音乐客户端 / 工具，基于互联网上可访问的公开网络接口进行开发，初衷是学习网络接口调用、客户端架构设计与音频播放等相关技术。 项目代码与界面均为独立实现，不包含、不逆向、不破解官方客户端程序。所有数据均通过调用方自行配置的网络环境获取，项目本身不内置任何音乐资源。 > 如官方平台对本项目提出权利主张或整改要求，作者将配合进行更名、修改或下架处理。 --- ## ✨ 功能特性 - 音乐资源搜索与关键词检索 - 在线歌曲播放与歌词解析展示 - 公开歌单、个人歌单浏览查看 - 基础播放控制（上一首 / 下一首 / 暂停 / 进度拖动） - 轻量化运行，界面简洁，无内置广告与推广 - 适配主流桌面 / 移动端运行环境（以实际代码为准） > 以上功能以仓库实际代码为准，部分能力可能随平台接口调整而失效。 --- ## 🧱 技术栈 > 以下为通用占位说明，请按仓库实际工程补充核对。 - **开发语言**：以仓库源码为准（Python / Kotlin / Java / 其他） - **网络请求**：HTTP 客户端（OkHttp / Retrofit / Requests 等） - **音频播放**：本地播放器内核 - **数据存储**：本地配置 / 缓存数据库 - **构建工具**：以仓库工程文件为准（Gradle / pip / 其他） --- ## 🚀 快速开始 ### 1. 克隆仓库 ```bash git clone https://github.com/lick563/NetEase-Cloud-Music.git cd NetEase-Cloud-Music ``` ### 2. 安装依赖 ```bash # 请替换为仓库实际依赖安装方式，例如： pip install -r requirements.txt # 或 ./gradlew build ``` ### 3. 配置凭证（如需要） 若部分功能需要登录态，请在本地配置文件中填入你本人账号对应的 Cookie / 登录凭证： 1. 复制示例配置文件（如有 `config.example.json` / `.env.example`）为正式配置； 2. 填入有效凭证并保存； 3. 启动程序后即可访问对应功能。 > 凭证仅保存在你本地设备，项目不会上传、也不收集任何用户账号信息。 ### 4. 启动程序 ```bash # 请替换为仓库实际启动命令，例如： python main.py ``` --- ## ⚙️ 使用说明 1. 本项目仅调用公开可访问的接口，不提供任何破解、去限制、下载侵权资源的能力。 2. 部分歌曲受版权、地区、会员等级、接口风控等限制，可能无法播放或不可见，属于正常情况。 3. 平台接口策略可能随时调整、新增人机校验或风控措施，由此导致的功能异常不在作者保证范围内。 4. 请遵守所在国家 / 地区的相关法律法规，仅在个人合法授权范围内使用本软件。 --- ## 🚫 使用约束与禁止事项（严令禁止商用） 在遵守开源许可证的前提下，**本项目附加以下强制性约束，任何复制、修改、分发、部署本项目或其衍生作品的行为，均须同时遵守：** 1. **严禁任何形式的商业使用**。禁止将本项目、其源码、编译产物、衍生版本用于： - 直接或间接收费、付费下载、会员付费、打赏变现等任何盈利行为； - 商业化产品、SaaS 服务、内置广告、引流变现、捆绑推广； - 二次封装、贴牌打包后作为商品或服务对外提供； - 为企业、机构或其他商业主体提供有偿技术服务时使用本项目代码。 2. **禁止去除、篡改、隐藏本 README 及源码中的免责声明、版权标识与非商用条款**；任何对外分发的副本，必须原样保留上述声明。 3. **禁止以误导性方式宣称本项目为官方产品**，不得使用易使公众误认为其与网易云音乐官方存在关联的名称、标识或描述。 4. **禁止利用本项目从事侵犯版权、传播违法违规内容、干扰平台正常运行等行为**。 5. 个人学习、研究、自用之外的任何用途，均需事先获得作者书面授权；未经授权的商用行为，作者保留依法追究责任的权利。 --- ## ❗ 风险与责任免责 1. 本项目按「现状（AS IS）」提供，不作任何明示或默示担保，包括但不限于功能可用性、稳定性、适销性或特定用途适用性。 2. 使用者因使用本项目（含直接使用、修改后使用、二次分发、网络部署等）所产生的一切行为后果，包括但不限于账号受限、数据损失、侵权索赔、法律责任等，**均由使用者自行承担，与项目作者及贡献者无关**。 3. 本项目不保证接口长期可用，亦不保证与未来平台版本保持兼容；功能随接口失效而变化属于客观情况。 --- ## 🤝 贡献指南 欢迎通过 Issue 反馈问题、提交改进建议或 Pull Request： 1. Fork 本仓库； 2. 新建功能分支：`git checkout -b feature/your-feature`； 3. 提交修改，保持提交信息清晰； 4. 发起 Pull Request 并说明改动内容。 > 贡献时请确认你理解并同意：提交的代码将遵循本项目的开源协议与非商用附加约束。 --- ## ⭐ 支持项目 如果本项目对你的技术学习有帮助，欢迎点亮 Star 收藏。你的关注是项目持续维护的动力。 --- ## 📄 开源协议 本项目源代码以 **GNU Affero General Public License v3.0（AGPL-3.0）** 为基础开源，协议全文见仓库根目录 `LICENSE` 文件，官方文本：<https://www.gnu.org/licenses/agpl-3.0.html>。 ``` Copyright (C) 2026 lick563 This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more details. You should have received a copy of the GNU Affero General Public License along with this program. If not, see <https://www.gnu.org/licenses/>. ``` ### AGPL-3.0 要点 - 若修改本项目并对外发布（包括通过网络以服务形式提供），须同等以 AGPL-3.0 公开对应源代码； - 衍生作品须保留原作者版权声明与许可证文本。 ### 附加非商用条款（与上述协议并行生效） 除 AGPL-3.0 条款外，作者依据著作权法对本项目附加**非商用限制**：任何人不得在未获得作者书面授权的情况下，将本项目及其衍生作品用于任何商业目的。该附加条款优先于 AGPL-3.0 中与商用相关的默认授权；两者冲突时，以更严格的非商用约束为准。 --- ## 🙏 致谢 - 感谢开源社区中同类技术项目提供的思路参考； - 感谢所有测试、反馈 Issue 与参与贡献的开发者和爱好者。 > 本页面所述「网易云音乐」相关名称、商标均归其 respective 权利人所有，本项目仅作识别用途
+# NetEase-Cloud-Music
+
+<p align="center">
+  <b>个人开发的第三方音乐相关工具</b><br>
+  仅供技术学习与非商业交流
+</p>
+
+<p align="center">
+  <a href="https://www.gnu.org/licenses/agpl-3.0">
+    <img src="https://img.shields.io/badge/License-AGPL%20v3-blue.svg" alt="License: AGPL v3">
+  </a>
+  <img src="https://img.shields.io/badge/Non--commercial-%E4%B8%A5%E7%A6%81%E7%A6%81%E7%94%A8-red" alt="Non-commercial">
+</p>
+
+> ⚠️ **重要声明（务必先读）**
+>
+> 1. 本项目为个人开发的非商业性技术学习项目，与网易云音乐及其运营主体不存在任何隶属、合作、授权或背书关系，也不是官方客户端。
+> 2. 项目名称中出现的相关名称仅用于说明研究对象，不代表获得相关方许可。
+> 3. 本项目不提供、不存储、不上传、不传播任何音乐或其他受版权保护的内容，相关权利归权利人所有。
+> 4. 请仅在合法、合规并遵守平台服务条款的前提下使用。不得利用本项目实施侵权、批量抓取、绕过访问控制或其他违规行为。
+
+## 项目简介
+
+NetEase-Cloud-Music 是一个用于学习网络请求、客户端开发、界面设计及相关技术的个人项目。
+
+本项目旨在研究软件架构、交互逻辑、状态管理和用户体验，不保证功能完整、持续维护或长期可用。项目可能因平台调整、权限变化、网络环境或其他原因出现异常，具体功能以仓库当前代码和版本说明为准。
+
+## 功能特性
+
+- 项目基础结构与运行入口
+- 相关信息查询与展示
+- 本地配置及状态管理
+- 基础交互界面
+- 其他功能以实际代码为准
+
+以上内容需要根据项目真实情况核对。未实现、计划中或实验性的功能，不应描述为已经完成。
+
+## 环境要求
+
+- **操作系统**：以实际测试环境为准
+- **运行环境**：根据项目使用的语言和框架填写
+- **依赖管理工具**：根据实际项目填写
+- **网络环境**：部分功能可能需要访问互联网
+
+确认技术栈前，不要直接套用其他项目的安装与运行命令。
+
+## 快速开始
+
+### 克隆仓库
+
+```bash
+git clone https://github.com/lick563/NetEase-Cloud-Music.git
+cd NetEase-Cloud-Music
+```
+
+### 安装依赖
+
+填写项目真实的依赖安装命令，例如：
+
+```bash
+pip install -r requirements.txt
+```
+
+或：
+
+```bash
+npm install
+```
+
+### 配置
+
+请根据项目实际情况补充：
+
+- 配置文件名称与位置
+- 各项配置的含义
+- 是否需要账号、令牌或其他凭证
+- 环境变量的名称与示例
+- 配置错误时的排查方法
+
+请勿将密码、Cookie、令牌或其他私密信息提交到仓库。
+
+### 运行
+
+填写项目真实的启动命令，例如：
+
+```bash
+python main.py
+```
+
+或：
+
+```bash
+npm start
+```
+
+### 构建与测试
+
+如有构建、测试或打包流程，请列出真实命令，并说明生成文件的位置及运行方式。
+
+## 使用说明
+
+1. 使用本项目即表示你已阅读并理解本文件。
+2. 请遵守适用法律法规、平台规则及本项目许可证。
+3. 部分内容可能受版权、地区、账号权限或平台策略限制。
+4. 平台、依赖或运行环境变化后，部分功能可能失效。
+5. 遇到问题时，请先检查运行环境、配置和依赖版本。
+6. 提交问题前，请提供必要的复现步骤和错误信息。
+
+## 禁止商用
+
+本项目严令禁止任何形式的商业使用，包括但不限于：
+
+1. 出售本项目、其副本、修改版或衍生作品
+2. 将本项目用于收费软件、付费服务或会员服务
+3. 通过本项目直接或间接获取广告、流量、推广、赞助等商业利益
+4. 将本项目整合进商业产品、商业网站或商业服务
+5. 以托管、部署、二次分发等方式支持商业活动
+6. 对本项目进行商业宣传、授权或转售
+
+未经作者事先书面许可，任何人不得进行上述行为。个人学习、技术研究及非商业交流可以在遵守法律和许可证的前提下进行。
+
+需要说明的是，AGPL-3.0 本身允许商业利用。因此，“禁止商用”属于作者在 AGPL-3.0 之外作出的额外限制，不能仅靠许可证名称自动实现。若希望建立更明确的非商业许可制度，应另行采用具有相应授权条件的许可证或商业授权方案。
+
+## 开源许可
+
+本项目的基础代码采用 [GNU Affero General Public License v3.0](https://www.gnu.org/licenses/agpl-3.0.html) 发布，完整许可证见仓库根目录的 `LICENSE` 文件。
+
+```text
+Copyright (C) 2026 lick563
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program. If not, see https://www.gnu.org/licenses/.
+```
+
+使用、修改和分发本项目时，应遵守 AGPL-3.0 的要求，包括保留版权及许可声明、提供相应源代码并标明修改内容。若修改后的程序通过网络与用户交互，还应向相关用户提供相应源代码。
+
+- **AGPL-3.0 全文**：<https://www.gnu.org/licenses/agpl-3.0.txt>
+
+如果许可证要求与本文件中的非商业限制发生冲突，在适用法律允许的范围内，应按更严格的非商业约束处理；无法同时满足时应停止相关使用。本说明不构成法律意见，必要时请咨询专业律师。
+
+第三方依赖、图片、字体、图标及其他素材可能采用不同许可，应以对应目录和许可证文件为准。
+
+## 免责声明
+
+本项目按“现状”提供，不附带任何明示或默示担保，包括适销性、特定用途适用性及不侵权担保。
+
+在适用法律允许的最大范围内，作者不对因使用或无法使用本项目造成的直接、间接、偶然、特殊或后续损失承担责任。使用者应自行评估风险，并对自己的行为负责。
+
+本声明不排除依法不能排除的责任。
+
+## 贡献指南
+
+欢迎提交 Issue 和 Pull Request。提交前请确认：
+
+1. 你有权发布所提交的内容
+2. 提交内容不含私密凭证或个人信息
+3. 新增素材具有合适的许可
+4. 代码符合项目现有风格
+5. 必要的测试已经完成
+6. 文档已同步更新
+7. 提交说明清楚描述修改目的和内容
+
+除非另有书面约定，向本项目提交的代码可按照本项目的 AGPL-3.0 许可及非商业约束使用。
+
+## 联系方式
+
+- **问题反馈**：GitHub Issues
+- **安全问题**：请勿公开披露，可通过仓库提供的私密方式报告
+- **商业授权**：须取得作者事先书面许可
+
+如果本项目对你有帮助，可以为仓库点一个 Star。
